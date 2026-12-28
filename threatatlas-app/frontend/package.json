@@ -23,7 +23,7 @@
     "@tailwindcss/vite": "^4.3.3",
     "@types/react-syntax-highlighter": "^15.5.13",
     "@xyflow/react": "^12.11.2",
-    "axios": "^1.20.0",
+    "axios": "^1.23.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "date-fns": "^4.4.0",
@@ -73,8 +73,9 @@
       "lodash": "4.18.1",
       "form-data": "4.0.6",
       "nanoid": "3.3.18",
-      "ip-address": "10.7.1",
-      "fast-uri": "3.1.8",
+      "ip-address": "10.7.8",
+      "fast-uri": "4.2.4",
+      "minimatch": "11.0.29",
       "qs": "6.16.0",
       "js-yaml": "4.3.2",
       "browserslist": "4.28.7",
@@ -87,7 +88,11 @@
       "picomatch@4.0.3": "4.0.4",
       "path-to-regexp": "8.4.2",
       "brace-expansion@1.1.12": "1.1.21",
-      "brace-expansion@5.0.4": "5.0.9"
+      "brace-expansion@5.0.4": "5.0.9",
+      "axios": "1.23.0",
+      "css-what": "8.1.0",
+      "cross-spawn": "7.1.2",
+      "domutils": "4.1.2"
     }
   }
 }
